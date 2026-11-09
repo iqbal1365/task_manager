@@ -8,5 +8,5 @@ if (isset($_SESSION['user_id']) && isset($_GET['id'])) {
     $stmt->execute();
 }
 header("Location: dashboard.php");
-exit();
+exit();SAYA HENSEMxczcxzSS
 ?>
